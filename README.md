@@ -8,8 +8,7 @@ Whether you're designing, coding, writing, or creating content, this app helps t
 
 ## 🚀 Live Demo
 
-👉🏼 [View Live App](#)
-*(replace with your deployed link)*
+👉🏼 [View Live App](https://whitgunt77.github.io/daily-creative-prompt-generator/)
 
 ---
 
